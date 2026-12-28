@@ -1,0 +1,10 @@
+# Keep this repository code-only. Review changes to this list before adding new files.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/tc_v1_train_predict_all_in_one.py
+!/v1_features.py
+!/predict.py
+!/test_v1.py
